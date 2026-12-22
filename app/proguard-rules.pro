@@ -1,0 +1,2 @@
+-keep class com.imanmn.imscan.data.** { *; }
+-dontwarn com.google.common.util.concurrent.**
