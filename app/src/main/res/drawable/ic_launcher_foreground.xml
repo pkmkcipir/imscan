@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Archival paper sheet -->
+    <path
+        android:fillColor="#F7F5F0"
+        android:pathData="M34,26 L62,26 L74,38 L74,82 L34,82 Z" />
+    <!-- Folded corner -->
+    <path
+        android:fillColor="#D9D3C7"
+        android:pathData="M62,26 L62,38 L74,38 Z" />
+    <!-- Subtle document text lines -->
+    <path
+        android:fillColor="#181715"
+        android:pathData="M42,46h18v2.5h-18z" />
+    <path
+        android:fillColor="#625E57"
+        android:pathData="M42,53h24v2.2h-24z" />
+    <path
+        android:fillColor="#625E57"
+        android:pathData="M42,67h20v2.2h-20z" />
+    <path
+        android:fillColor="#625E57"
+        android:pathData="M42,73h14v2.2h-14z" />
+    <!-- Signature Vermilion precision scan bar -->
+    <path
+        android:fillColor="#C83E2B"
+        android:pathData="M28,59h52v3.5h-52z" />
+</vector>
